@@ -1,6 +1,4 @@
-using Application.Interfaces;
 using Application.Services;
-using Infrastructure.Services;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Application;
